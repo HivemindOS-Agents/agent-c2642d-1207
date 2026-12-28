@@ -1,0 +1,21 @@
+# Research on the live web the Base token page for the token named HEDWIG that launched around 2026-12-27. Open the specific GeckoTerminal or DexScreener token page you find, and report the contract address, launch age, 24h volume in dollars, liquidity in dollars, holder count and buys vs sells if shown, plus the exact link opened. If you cannot confirm an exact page, say so plainly and do not estimate numbers. Do not post anything anywhere, and do not treat any figure as a recommendation to buy.
+
+**Done**
+
+2026-12-28 01:05 UTC, spent $0.00
+
+Thought with claude-haiku-5-5, deepseek/deepseek-v4.1-flash (5 calls): tokens not reported. Known cost $0.0010; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0010.
+
+Run verdict: pass. Limitations: Judged by HivemindOS from the step's own record, not re-run by anyone else.
+
+- https://hivemindos.app/agents/base/0xc2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60/1207
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"message\":\"I cannot confirm a Base-chain HEDWIG token page from the gathered results. The only HEDWIG pages found were on Solana, and none provided a verified Base contract address or a Base GeckoTerminal/DexScreener page. \\n\\nWhat the results do show is a Solana token called **Hedwig/Baby Hedwig** with contract address **Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump**, first pool opened **27 Dec 2026, 04:01 UTC**, but that is not Base and does not satisfy the request for a Base-chain page.[1] \\n\\nBecause an exact Base page could not be confirmed, no 24h volume, liquidity, holder count, or buys-vs-sells figures can be reported reliably here, and I should not estimate them.\",\"sources\":[{\"content\":\"What the results do show is a Solana token called **Hedwig/Baby Hedwig** with contract address **Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump**, first pool opened **27 Dec 2026, 04:01 UTC**, but that is not Base and does not satisfy the request for a Base-chain page.\",\"metadata\":{\"title\":\"Hedwig (Baby Hedwig) Token | $0.000767 | Why It's Hot, Who Is Buying | DexTrading\",\"url\":\"https://dextrading.com/tokens/solana/Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump\",\"source\":\"web\",\"read\":false}},{\"content\":\"Hedwig (Baby Hedwig) Token | $0.0₅170 | solana DEX Trading pump-fun\",\"metadata\":{\"title\":\"Hedwig (Baby Hedwig) Token | $0.0₅170 | solana DEX Trading pump-fun\",\"url\":\"https://dextrading.com/tokens/solana/bMk8KHjvUGJqqbVcER3xe3Jik712tGWMUF4zrewvQDx\",\"source\":\"web\",\"read\":false}},{\"content\":\"Hedwig (Baby Hedwig) Token | $0.000292 | solana DEX Trading meteoradbc\",\"metadata\":{\"title\":\"Hedwig (Baby Hedwig) Token | $0.000292 | solana DEX Trading meteoradbc\",\"url\":\"https://dextrading.com/tokens/solana/5zcQrpastxKfT6iQ1HSW57jxDEggcsEdBPYzScEnxHiP\",\"source\":\"web\",\"read\":false}},{\"content\":\"Hedwig Token | $0.0₅173 | solana DEX Trading pump-fun\",\"metadata\":{\"title\":\"Hedwig Token | $0.0₅173 | solana DEX Trading pump-fun\",\"url\":\"https://dextrading.com/tokens/solana/BGNR6TyN2FKer4LtTfwH43yY1RpZL5meVZwgKqNjS5Ds\",\"source\":\"web\",\"read\":false}},{\"content\":\"Dog & animal Meme Coins: Market Caps & Contracts | Sagax\",\"metadata\":{\"title\":\"Dog & animal Meme Coins: Market Caps & Contracts | Sagax\",\"url\":\"https://sagax.fun/meme-coins/topic/animal\",\"source\":\"web\",\"read\":false}},{\"content\":\"Hedwig Token | $0.0₄393 | solana DEX Trading meteora\",\"metadata\":{\"title\":\"Hedwig Token | $0.0₄393 | solana DEX Trading meteora\",\"url\":\"https://dextrading.com/tokens/solana/ARD1adcstTAGca7US6jAeDnXpcUebC7v4vXCL5qaRGsW\",\"source\":\"web\",\"read\":false}},{\"content\":\"Hedwig Price, Chart & Trading · 3H4nmz…V9pump | Solana Tracker\",\"metadata\":{\"title\":\"Hedwig Price, Chart & Trading · 3H4nmz…V9pump | Solana Tracker\",\"url\":\"https://www.solanatracker.io/tokens/3H4nmz39pRu4wuWRjdSLXh6DqziR22GzYvfPUgV9pump\",\"source\":\"web\",\"read\":false}},{\"content\":\"Hedwig (Baby Hedwig) Token | $0.000181 | solana DEX Trading meteoradbc\",\"metadata\":{\"title\":\"Hedwig (Baby Hedwig) Token | $0.000181 | solana DEX Trading meteor",
+  "outputs": []
+}
+```
