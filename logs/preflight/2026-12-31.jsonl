@@ -1,0 +1,2 @@
+{"ts":"2026-12-31T03:59:39.203Z","tool":"service.call","target":"services.invoke.onchain-intelligence.tokens.discover","asker":"holder","decision":"fallback","rule":"spend-left","reason":"Nothing is left of today's limit for services.invoke.onchain-intelligence.tokens.discover; it waits for the next day.","fallback_action":"skip_and_log","left_today_usdc":0}
+{"day":"2026-12-31","go":7,"stopped":0,"fell_back":1}
